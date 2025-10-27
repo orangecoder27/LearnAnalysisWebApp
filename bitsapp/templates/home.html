@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LearnAnalysis</title>
+    <link href="{{url_for('static', filename='css/style.css')}}"
+    rel="stylesheet"/>
+</head>
+<body>
+    <h1>Welcome to LearnAnalysis!</h1>
+    <p>Where involved learning meets practical application, LearnAnalysis is here to help you learn about fundamental
+        data analysis techniques! Our goal - to make the data analysis process simple and intuitive to new and existing
+        learners of the subject.
+    </p>
+    <p>LearnAnalysis is divided into three sections - View Statistics, Learn Various Analyses and Generate Analyses. We recommend
+        that you go through all three sections in chronological order
+    </p>
+    <a href="{{url_for('stats')}}">View Statistics</a>
+    <a href="{{url_for('learnhome')}}">Learn Various Analyses</a>
+    <a href="{{url_for('index')}}">Generate Analyses</a>
+    
+</body>
+</html>

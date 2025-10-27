@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Generate Analyses</title>
+    <link href="{{url_for('static', filename='css/style.css')}}"
+    rel="stylesheet"/>
+</head>
+<body>
+    <h1>Generate Analyses</h1>
+    <!---
+    <form action="/weather">
+        <input type="text", name="city", id="city", placeholder="Enter a City"/>
+        <button type="submit">Submit</button>
+    </form>
+    --->
+    <a href="{{url_for('bar_data')}}">Generate A Bar Chart</a>
+    <a href="{{url_for('pie_data')}}">Generate A Pie Chart</a>
+    <a href="{{url_for('line_data')}}">Generate A Line Graph</a>
+    <a href="{{url_for('scatter_data')}}">Generate A Scatter Plot</a>
+    <a href="{{url_for('regression_data')}}">Generate A Regression</a>
+    <a href="{{url_for('classification_data')}}">Generate A Classification</a>
+    
+</body>
+</html>

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Learn Various Analyses</title>
+    <link href="{{url_for('static', filename='css/health.css')}}"
+    rel="stylesheet"/>
+</head>
+<body>
+    <h1>Central Tendencies</h1>
+    <p>You're a team manager and it's up to you to find out who are the highly consistent stars in the basketball league.
+        There are of course several statistics you could use, but you've been tasked with hiring a player that scores more points.
+        So, how would you go about doing this search? You could just check who had the highest points per game last season, but 
+        what if that year was a fluke year or a year with unprecedented conditions? In such a case, it would be better to take a bunch of
+        years' data and find a single value that summarises this data.
+    </p>
+    <p>
+        To do so, we can use a statistic called the mean. The mean refers to the sum total of values divided by the number of values.
+        It basically tells us what the exact central point of a bunch of values would be when taken on average. In fact, mean is also
+        refered to as average. Mean is useful in summarizing values and can also be used for comparison (since mean standardizes a value).
+    </p>
+    <p>
+        Let's take a look at Lebron's scoring data:
+    </p>
+    <table>
+        <thead>
+            <tr>
+                <th>Season</th>
+                <th>Points</th>
+            </tr>
+        </thead>
+        <tbody>
+            {% for row in rows %}
+            <tr>
+                <td>{{ row['Season'] }}</td>
+                <td>{{ row['PTS'] }}</td>
+            </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+    <p>Data From BasketballReference</p>
+    <p>Now we can see that Lebron has played a total of __ seasons. We can also see his Points per game in each season.
+        The points per game metric varies for each season and thus, it would be better to use the mean to summarise the data.
+        When we add up the values, we get __. Dividing this by the number of seasons, we get the mean as __. So this number tells 
+        us that on average, Lebron has scored __ points per game in his career so far. This is a good summarization of his career,
+        and can also be used in comparison.
+    </p>
+    <p>
+        Say another player X scored 15, 15, 10, 18, 35. Although he scored, an insane 35 points per game last season, his years prior 
+        may indicate his lack of consistency. Thus, we can use the mean to summarise this data, which gives a career points per game 
+        of 18.6, which is not nearly as high as James'. Thus, mean is extremely important for comparing values.
+    </p>
+    <p>
+        Similar for median, mode and standard deviation.
+    </p>
+</body>
+</html>
